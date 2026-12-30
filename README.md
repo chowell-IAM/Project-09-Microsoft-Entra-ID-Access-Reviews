@@ -433,8 +433,24 @@ This project strengthened my practical understanding of Identity Governance and 
 
 It also reinforced the importance of validating access throughout the employee lifecycle rather than focusing exclusively on initial provisioning and termination.
 
----
 
+## 19. Screenshot Evidence
+
+The following screenshot evidence documents the complete access review lifecycle, including configuration, reviewer decisions, business justification, automated remediation, and audit validation.
+
+[View All 22 Project Screenshots](./screenshots/)
+
+| Screenshots | Evidence |
+|---|---|
+| 9-01 | Mover scenario before access review |
+| 9-02 to 9-08 | Access review configuration and activation |
+| 9-09 to 9-13 | My Access certification and reviewer decisions |
+| 9-14 to 9-16 | Review results, audit activity and business justification |
+| 9-17 to 9-18 | Review completion and automated remediation |
+| 9-19 | Mover scenario after access review |
+| 9-20 to 9-22 | Automated group removal audit evidence |
+
+---
 ## Author
 
 **Corey Howell**
